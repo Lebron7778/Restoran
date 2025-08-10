@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Uğur Ailəvi Restoran — Menyu</title>
+  <meta name="description" content="Uğur Ailəvi Restoran — Qaxın təbiətindən ilhamlanan dağlıq temalı menyu. Mobil-first, offline dəstəyi, QR üçün uyğun." />
+  <meta name="theme-color" content="#567154" />
+  <link rel="icon" href="#icon" />
+  <link rel="manifest" href="/manifest.json" />
+  <style>
+    :root{
+      --bg-100: #fbf7f0;
+      --bg-200: #f3efe8;
+      --card: #ffffff;
+      --accent: #567154;
+      --accent-2: #3e5c3a;
+      --muted: #6f665a;
+      --gold: #c9a85a;
+      --glass: rgba(255,255,255,0.66);
+      --radius: 14px;
+      --maxw: 1024px;
+      --mobile-gap: 14px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg-100),var(--bg-200));color:#111}
+    a{color:inherit}
+    .container{max-width:var(--maxw);margin:0 auto;padding:18px}
+    header{display:flex;align-items:center;gap:12px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:72px;height:72px;border-radius:14px;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#fff,#f6f6f2);box-shadow:0 8px 30px rgba(40,50,40,0.08)}
+    .logo svg{width:58px;height:58px}
+    h1{margin:0;font-size:20px}
+    .tag{color:var(--muted);font-size:13px;margin-top:4px}
+    .hero{margin-top:14px;border-radius:18px;padding:16px;background-image:linear-gradient(180deg,rgba(86,113,84,0.06),rgba(201,168,90,0.03));display:flex;align-items:center;gap:12px}
+    .hero .left{flex:1}
+    .hero .cta{display:flex;gap:10px;margin-top:10px}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;border:none}
+    .btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(86,113,84,0.12)}
+    .btn.wh{background:#25D366;color:#fff}
+    .btn.dl{background:var(--gold);color:#222}
+    .menu{margin-top:18px}
+    .section{margin-top:20px}
+    .section-header{display:flex;align-items:center;gap:12px}
+    .section h2{margin:0;font-size:16px;color:var(--accent);padding-left:10px;border-left:4px solid var(--gold)}
+    .desc{color:var(--muted);font-size:13px}
+    .list{margin-top:12px;display:grid;grid-template-columns:1fr;gap:12px}
+    .card{display:flex;gap:12px;align-items:center;padding:12px;border-radius:12px;background:var(--card);box-shadow:0 10px 30px rgba(20,30,20,0.04)}
+    .thumb{width:92px;height:72px;border-radius:10px;background:linear-gradient(135deg,#e7efe3,#f6efe1);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--muted)}
+    .info{flex:1}
+    .title{font-weight:800}
+    .meta{color:var(--muted);font-size:13px;margin-top:6px}
+    .price{font-weight:800;color:var(--accent);min-width:64px;text-align:right}
+    .quick{position:fixed;left:12px;right:12px;bottom:18px;display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 12px;border-radius:999px;background:linear-gradient(90deg,rgba(255,255,255,0.98),rgba(255,255,255,0.9));box-shadow:0 20px 40px rgba(30,40,20,0.08);backdrop-filter:blur(6px);z-index:60}
+    .quick .left{display:flex;gap:8px;align-items:center}
+    .quick small{color:var(--muted)}
+    .notes{margin-top:18px;font-size:13px;color:var(--muted)}
+    footer{margin-top:26px;color:var(--muted);font-size:13px}
+    @media print{.quick, .actions, .btn {display:none} body{background:#fff}}
+    @media(min-width:800px){.list{grid-template-columns:repeat(2,1fr)} .logo{width:84px;height:84px} h1{font-size:26px}}
+    .card:hover{transform:translateY(-4px);transition:transform .25s cubic-bezier(.2,.9,.2,1)}
+    .btn:active{transform:scale(.98)}
+    .btn:focus{outline:3px solid rgba(86,113,84,0.16);outline-offset:3px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Uğur logo">
+            <rect width="64" height="64" rx="10" fill="#fbf7f0" />
+            <g transform="translate(6,6)">
+              <path d="M2 40 L18 8 L30 26 L44 0 L54 40 Z" fill="#567154" />
+              <circle cx="46" cy="6" r="6" fill="#f2c96b" />
+            </g>
+          </svg>
+        </div>
+        <div>
+          <h1>Uğur Ailəvi Restoran</h1>
+          <div class="tag">Qaxın dadı, təbiətin ətri — ev yeməkləri</div>
+        </div>
+      </div>
+    </header>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="left">
+        <div id="hero-title" style="font-weight:700">Dağlıq temalı mobil menyu — QR/Offline hazır</div>
+        <div class="desc" style="margin-top:6px">Menyu QR ilə açıldıqda telefonda tam ekran, aşağı-yuxarı sürüşdürülən, şəkillərlə zenginləşdirilmiş təcrübə təqdim edir.</div>
+        <div class="cta">
+          <button class="btn" id="installBtn">Tətbiqə əlavə et</button>
+          <a class="btn wh" id="whBtn" href="#">WhatsApp-a at</a>
+          <button class="btn dl" id="downloadBtn">HTML kimi yüklə</button>
+        </div>
+      </div>
+    </section>
+    <main class="menu" role="main" aria-label="Menyu">
+      <section class="section" aria-labelledby="salads">
+        <div class="section-header"><h2 id="salads">SALATLAR</h2></div>
+        <div class="list">
+          <article class="card" data-id="sal1">
+            <div class="thumb" aria-hidden>Img</div>
+            <div class="info">
+              <div class="title">Paytaxt salatı</div>
+              <div class="meta">Pomidor, xiyar, göyərti, zeytun yağı — ev üsulu.</div>
+            </div>
+            <div class="price">5 ₼</div>
+          </article>
+          <article class="card" data-id="sal2">
+            <div class="thumb" aria-hidden>Img</div>
+            <div class="info">
+              <div class="title">Toyuq salatı</div>
+              <div class="meta">Qızardılmış toyuq, qarışıq yarpaqlar, limonlu sous.</div>
+            </div>
+            <div class="price">4.5 ₼</div>
+          </article>
+          <article class="card" data-id="sal3">
+            <div class="thumb" aria-hidden>Img</div>
+            <div class="info">
+              <div class="title">Mimoza</div>
+              <div class="meta">Yumurta, mayonez, tərəvəz — klassik dad.</div>
+            </div>
+            <div class="price">6 ₼</div>
+          </article>
+          <article class="card" data-id="sal4">
+            <div class="thumb" aria-hidden>Img</div>
+            <div class="info">
+              <div class="title">Çoban salatı</div>
+              <div class="meta">Dağ tərzi tərəvəz salatı — təzə və sadə.</div>
+            </div>
+            <div class="price">3.5 ₼</div>
+          </article>
+          <article class="card" data-id="sal5">
+            <div class="thumb" aria-hidden>Img</div>
+            <div class="info">
+              <div class="title">Sezar salatı</div>
+              <div class="meta">Romaine, pendir, Sezar sousu — balanslı.</div>
+            </div>
+            <div class="price">7 ₼</div>
+          </article>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="soups">
+        <div class="section-header"><h2 id="soups">ŞORBALAR</h2></div>
+        <div class="list">
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Dovğa</div><div class="meta">Ənənəvi qaymaqlı şorba — yazın ləzzəti.</div></div><div class="price">3.5 ₼</div></article>
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Toyuq şorbası</div><div class="meta">Təzə tərəvəz və toyuq ətindən hazırlanır.</div></div><div class="price">4 ₼</div></article>
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Göbələk şorbası</div><div class="meta">Kремли dağ göbələyi şorbası — isti və doyurucu.</div></div><div class="price">4.5 ₼</div></article>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="mains">
+        <div class="section-header"><h2 id="mains">İSTİ YEMƏKLƏR</h2></div>
+        <div class="list">
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Qax Kebabı</div><div class="meta">Odun üzərində bişmiş ət, ev pendiri ilə.</div></div><div class="price">14 ₼</div></article>
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Toyuq plovu</div><div class="meta">Ənənəvi resept, ədviyyatlar və quru meyvələr.</div></div><div class="price">12 ₼</div></article>
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Qaynatma</div><div class="meta">Ev üsulu qaynadılmış ət — zəngin suyu ilə.</div></div><div class="price">10 ₼</div></article>
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Göbələkli güveç</div><div class="meta">Dağ göbələyi və pendir ilə hazırlanmış.</div></div><div class="price">11 ₼</div></article>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="snacks">
+        <div class="section-header"><h2 id="snacks">QƏLYANALTILAR</h2></div>
+        <div class="list">
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Kartof qızartması</div><div class="meta">Xırt-xırt ev üslubu — yanında ev sousu.</div></div><div class="price">3 ₼</div></article>
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Pendirlə dolma</div><div class="meta">Ev pendiri ilə hazırlanmış, qızardılmış.</div></div><div class="price">4.5 ₼</div></article>
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Balqabaq qızartması</div><div class="meta">Sezon məhsulu — yüngül və dadlı.</div></div><div class="price">3.5 ₼</div></article>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="drinks">
+        <div class="section-header"><h2 id="drinks">İÇKİLƏR</h2></div>
+        <div class="list">
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Dağ çayı (stakan)</div><div class="meta">Təzə bitki çayı — dağ ətirli.</div></div><div class="price">2 ₼</div></article>
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Ayran</div><div class="meta">Ev ayranı — sərinləşdirici.</div></div><div class="price">1.5 ₼</div></article>
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Portağal şirəsi</div><div class="meta">Təzə sıxılmış — vitamini zəngin.</div></div><div class="price">3 ₼</div></article>
+        </div>
+      </section>
+      <section class="section" aria-labelledby="desserts">
+        <div class="section-header"><h2 id="desserts">DESSERTLƏR</h2></div>
+        <div class="list">
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Ev şəkəri</div><div class="meta">Yerli bal ilə hazırlanmış şirniyyat.</div></div><div class="price">5 ₼</div></article>
+          <article class="card"><div class="thumb">Img</div><div class="info"><div class="title">Şokolad keks</div><div class="meta">İsti və şirəli — desert sevənlər üçün.</div></div><div class="price">4 ₼</div></article>
+        </div>
+      </section>
+    </main>
+    <div class="notes">Əlavə məlumat: Gluten-free və vegetarian seçimlər üçün personaldan soruşun. Yeməklərin tərkibi sezon və tədarükə görə dəyişə bilər.</div>
+    <footer>Ünvan: Qax kəndi — Uğur Ailəvi Restoran · Telefon: +994 XX XXX XX XX · İş saatları: 09:00 — 22:00</footer>
+  </div>
+  <div class="quick" role="region" aria-label="Sürətli əmrlər">
+    <div class="left">
+      <strong>Uğur Ailəvi</strong>
+      <small> • Telefon: +994 XX XXX XX XX</small>
+    </div>
+    <div class="right">
+      <button class="btn" id="callBtn">Zəng et</button>
+      <button class="btn wh" id="whQuick">WhatsApp</button>
+    </div>
+  </div>
+  <script>
+    const phone = '+994XXXXXXXXX';
+    const callBtn = document.getElementById('callBtn');
+    const whQuick = document.getElementById('whQuick');
+    const whBtn = document.getElementById('whBtn');
+    const downloadBtn = document.getElementById('downloadBtn');
+    callBtn.addEventListener('click', ()=>{ location.href = 'tel:'+phone });
+    whQuick.addEventListener('click', ()=>{ window.open('https://wa.me/'+phone.replace(/\D/g,''),'_blank') });
+    whBtn.addEventListener('click', (e)=>{ e.preventDefault(); window.open('https://wa.me/?text='+encodeURIComponent('Uğur Ailəvi Restoran menyusu - bax: ' + location.href),'_blank') });
+    downloadBtn.addEventListener('click', ()=>{
+      const html = '<!doctype html>\\n' + document.documentElement.outerHTML;
+      const blob = new Blob([html], {type: 'text/html'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'ugur_menyu_index.html'; document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+    });
+    let deferredPrompt;
+    const installBtn = document.getElementById('installBtn');
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      installBtn.style.display = 'inline-flex';
+    });
+    installBtn.addEventListener('click', async ()=>{
+      if(deferredPrompt){
+        deferredPrompt.prompt();
+        const choice = await deferredPrompt.userChoice;
+        if(choice.outcome === 'accepted') console.log('User accepted install');
+        deferredPrompt = null;
+      } else {
+        alert('Bu xüsusiyyət üçün saytı HTTPS vasitəsilə hostingə yerləşdirməlisiniz.');
+      }
+    });
+    document.querySelectorAll('.card').forEach(card=>{
+      card.tabIndex = 0;
+      card.addEventListener('keypress', (e)=>{ if(e.key === 'Enter') card.click(); });
+      card.addEventListener('click', ()=>{ navigator.clipboard.writeText(card.querySelector('.title').textContent + ' — ' + card.querySelector('.price').textContent); alert('Məhsul adı panoya kopyalandı: ' + card.querySelector('.title').textContent); });
+    });
+    if('serviceWorker' in navigator){
+      navigator.serviceWorker.register('/sw.js').then(()=>console.log('SW registered')).catch(()=>console.log('SW register failed'));
+    }
+  </script>
+</body>
+</html>
